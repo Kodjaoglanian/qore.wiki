@@ -8,7 +8,7 @@ The connections screen is the central hub for managing saved service connections
 
 | Command | Description |
 |---------|-------------|
-| `add` | Add a new connection (redis, postgres, mysql, mongo, s3, http, ssh) |
+| `add` | Add a new connection (redis, postgres, mysql, mongo, s3, http, ssh, git) |
 | `connect <n>` | Connect to saved connection number n |
 | `test <n>` | Test connection number n without connecting |
 | `rm <n>` | Remove connection number n |
@@ -21,7 +21,7 @@ The connections screen is the central hub for managing saved service connections
 
 Type `add` and press Enter. You will be prompted for:
 
-1. **Connection type**: redis, postgres, mysql, mongo, s3, http, or ssh
+1. **Connection type**: redis, postgres, mysql, mongo, s3, http, ssh, or git
 2. **Name**: A friendly name for the connection (shown in the list)
 3. **Host**: Server hostname or IP address
 4. **Port**: TCP port number
@@ -108,6 +108,15 @@ The connection is immediately encrypted and stored in the vault.
 | Password | SSH password (optional if using key) |
 | Key Path | Path to private key file (optional) |
 | Passphrase | Key passphrase (optional) |
+
+### Git Repository
+
+| Field | Description |
+|-------|-------------|
+| Name | Friendly name |
+| Path | Local path to the git repository (e.g. ~/projects/my-repo) |
+
+Git connections skip port, username, and password steps. The connection uses the local `git` CLI via `Bun.spawn` to execute commands in the specified repository path.
 
 ## Testing Connections
 

@@ -38,6 +38,7 @@ src/
       mongo.ts           # MongoDB wire driver
       http.ts            # HTTP API manager (generic REST)
       ssh.ts             # SSH remote manager (ssh2)
+      git.ts             # Git repository manager (CLI wrapper)
   mcp/
     index.ts             # MCP server entry point
     server.ts            # JSON-RPC 2.0 server (stdio transport)
@@ -115,6 +116,7 @@ Each connection type has a dedicated manager implementing a common interface.
 | `s3.ts` | S3-compatible REST |
 | `http.ts` | HTTP REST |
 | `ssh.ts` | SSH (ssh2 library) |
+| `git.ts` | Git (local CLI wrapper via Bun.spawn) |
 
 The `manager.ts` file provides a factory function that returns the correct manager based on connection type.
 

@@ -12,7 +12,7 @@ This page tracks implemented features and planned work for Qore.
 - Docker Unix socket integration (containers, images, stats, exec)
 - Terminal-native welcome screen
 - Secure credential vault (AES-256-GCM + scrypt)
-- Connection managers for Redis, S3-compatible storage, PostgreSQL, MySQL, MongoDB, HTTP API, and SSH
+- Connection managers for Redis, S3-compatible storage, PostgreSQL, MySQL, MongoDB, HTTP API, SSH, and Git repositories
 - Connections and service screens
 - Vault password change flow in the UI
 - Encrypted connection import and export (QOREX1 bundle format)
@@ -76,6 +76,12 @@ This page tracks implemented features and planned work for Qore.
 - CLI help: `qore mcp --help`
 - Configuration examples for Claude Desktop, Cursor, Windsurf
 - Documentation: docs/mcp.md, config helpers
+
+### Git
+
+- Git repository management: branch tree visualization, staging, committing, merging, rebasing, cherry-picking, blaming, tagging, and remote management
+- ASCII branch tree dashboard with ahead/behind counts and upstream tracking
+- 25+ git commands: status, diff, log, branches, checkout, branch, stage, unstage, commit, amend, merge, rebase, fetch, pull, push, cherry-pick, revert, blame, tags, tag, remotes, remote-add, exec
 
 ### CI/CD
 

@@ -32,6 +32,7 @@ Qore combines infrastructure discovery, secure credential management, and protoc
 - [Database Tools](Database-Tools) -- PostgreSQL, MySQL, MongoDB, and Redis operations
 - [S3 Storage](S3-Storage) -- Object storage management
 - [HTTP API](HTTP-API) -- REST API interaction
+- [Git Repository](Git-Repository) -- Branch tree, staging, committing, and remote management
 
 ### MCP Server
 
