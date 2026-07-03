@@ -99,7 +99,7 @@ The vault subsystem handles credential encryption, storage, and the MCP socket b
 | Module | Function |
 |--------|----------|
 | `crypto.ts` | scrypt key derivation + AES-256-GCM encryption |
-| `vault.ts` | Vault file read/write, connection add/remove |
+| `vault.ts` | Vault file read/write, connection add/remove, automatic backup rotation (max 5), restore |
 | `types.ts` | Connection type definitions and labels |
 | `socket-bridge.ts` | Unix socket server for MCP vault access |
 
