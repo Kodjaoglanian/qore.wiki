@@ -1,6 +1,11 @@
 # SSH Toolkit
 
-The SSH service screen provides a comprehensive set of commands for remote server management. All commands execute over an SSH connection using the ssh2 library with interactive PTY support.
+The SSH service screen provides a split-pane **SSH Command Center** with 6 quick-filter categories (`1:All`, `2:Shell`, `3:Sys`, `4:Docker`, `5:Ops`, `6:Net`), live RAM/Disk telemetry meters, recent/favorite commands, and native interactive PTY support (`client.shell()`).
+
+Inside an active `shell` or `edit` PTY session:
+- Arrow keys (`↑`/`↓`/`←`/`→`), `Tab`, `Esc`, and `Ctrl+A..Z` are forwarded directly to the remote shell/editor.
+- `PgUp`/`PgDn` scroll through PTY scrollback.
+- `Ctrl+D` exits the shell; `Ctrl+]` force-closes the PTY immediately.
 
 ---
 

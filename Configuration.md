@@ -4,6 +4,13 @@ Qore requires minimal configuration. Most settings are automatic, with a few opt
 
 ---
 
+## User Config & Update Cache
+
+Qore persists UI preferences and update checks under `~/.qore/` (overridable via `QORE_HOME`):
+
+- **`~/.qore/config.json`**: Stores `theme` (`torlink`, `cyber`, `emerald`, `amber`, `rose`), `autoProbeOnStart` (`true`), and `checkUpdates` (`true`).
+- **`~/.qore/update-check.json`**: Caches the latest GitHub release check for 6 hours so startup stays fast and offline-safe.
+
 ## Environment Variables
 
 | Variable | Description | Default |

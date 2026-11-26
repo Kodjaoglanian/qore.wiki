@@ -10,16 +10,25 @@ Qore uses `bun:test` for its test suite. Tests cover the core cryptography, vaul
 bun test
 ```
 
-## Test File
+## Test Files
 
-All tests are in `tests/core.test.ts`.
+Tests live in `tests/core.test.ts` and `tests/features.test.ts` (27 tests across 2 files).
 
 ## Current Test Coverage
 
-### Theme Tests
+### Theme, Config & UI Helpers
 
-- Verify all color keys exist in the color palette
-- Verify color values are valid hex strings
+- Multi-theme TrueColor switching, cycling, and `config.json` persistence
+- Latency and percentage threshold color mapping
+- Smooth meter bar rendering (`renderMeterString`) and Command Palette fuzzy scoring (`fuzzyMatch`)
+- Windows `createWindowsStdinBridge`, `parseWindowsNetstat`, SSH metrics parser, and overlay syntax colors
+
+### Local Providers, Health & Update Detection
+
+- `LocalS3Provider`: bucket creation/deletion and file upload/download/list/delete
+- `LocalPubSub`: topic publishing, subscriptions, and unsubscribe
+- Health check history, sparkline rendering, and interval configuration
+- `compareVersions` and `checkForUpdate` (6h cache and offline fallback)
 
 ### Cryptography Tests
 

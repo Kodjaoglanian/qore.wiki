@@ -25,6 +25,10 @@ The MCP server implements JSON-RPC 2.0 over stdio and is compatible with Claude 
 4. The MCP server executes the operation using the appropriate connection driver.
 5. The result is returned to the AI model as a JSON-RPC response over stdout. Credentials are never included in responses.
 
+### SSH Connection Pooling
+
+MCP SSH tools (`ssh_exec`, `ssh_test`, `ssh_get_info`, `ssh_upload`, `ssh_download`) reuse one authenticated SSH connection per host for up to 5 minutes of idle time (`SshManager({ pooled: true })`), avoiding repeated key-exchange handshakes. Responses from `ssh_exec`, `ssh_test`, and `ssh_get_info` include a `[timing]` breakdown (`vault`, `ssh-connect`, `exec`).
+
 ## Security Model
 
 ### Credential Isolation

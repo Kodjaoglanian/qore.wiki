@@ -10,10 +10,19 @@ Qore is operated entirely through the keyboard. Commands are typed in the bottom
 |---------|-------------|
 | `discover` | Scan ports, containers, daemons, system info, network, processes, and services |
 | `connections` | Manage saved service connections |
+| `dashboard` | Multi-service status overview (requires unlocked vault) |
+| `health` | Health checks with sparklines & uptime % (requires unlocked vault) |
+| `storage` | Browse and manage Local Emulated S3 or AWS S3 buckets and objects |
+| `providers` | Switch between Local and AWS storage/messaging providers & test Pub/Sub |
+| `theme [name]` | Cycle or set TrueColor theme (`torlink`, `cyber`, `emerald`, `amber`, `rose`) |
+| `update [install]` | Check GitHub for a newer release or install it from inside the TUI |
+| `lock` | Lock the vault and zero encryption keys in memory |
 | `vault` | Create or unlock the credential vault |
-| `help` | Show the full command reference |
+| `wiki` | Open the built-in Qore documentation book |
+| `help` | Show the searchable command reference |
+| `Ctrl+K` | Open the fuzzy Command Palette from any screen |
 | `back` / `esc` | Return to the previous screen |
-| `quit` / `exit` / `^c` | Exit Qore from any screen |
+| `quit` / `exit` / `^c` | Restore terminal and exit Qore from any screen |
 
 ## Navigation
 
@@ -30,13 +39,17 @@ Qore is operated entirely through the keyboard. Commands are typed in the bottom
 
 ## UX Features
 
-### Command History
+### Command Palette (`Ctrl+K`)
 
-Previous commands are saved during the session. When the input bar has text, use Up/Down arrows to cycle through history.
+Press `Ctrl+K` from any screen to open the fuzzy Command Palette. Search and jump directly to any screen, TrueColor theme, saved vault connection, or global action (`refresh`, `update`, `lock`, `quit`).
 
-### Tab Autocomplete
+### Themes
 
-Press Tab to cycle through commands that match the current input text.
+Qore ships with 5 24-bit TrueColor themes (`torlink`, `cyber`, `emerald`, `amber`, `rose`). Type `theme` to cycle or `theme <name>` to apply. Your choice is persisted in `~/.qore/config.json`.
+
+### Command History & Inline Ghost Autocomplete
+
+Previous commands are saved during the session. When the input bar has text, use Up/Down arrows to cycle through history. Matching commands appear inline as ghost text — press `Tab` to accept or cycle through matches, `Ctrl+W` to delete a word, and `Ctrl+U` to clear the line.
 
 ### Favorites
 

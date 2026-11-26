@@ -99,14 +99,22 @@ This page tracks implemented features and planned work for Qore.
 - docs/mcp.md with full tool reference
 - CONTRIBUTING.md with UI guidelines and PR checklist
 
+### UX & Platform
+
+- 5 TrueColor themes (`torlink`, `cyber`, `emerald`, `amber`, `rose`) persisted in `~/.qore/config.json`
+- Global fuzzy Command Palette (`Ctrl+K`) and inline ghost autocomplete
+- Split-pane SSH Command Center with 6 categories (`1`–`6`), RAM/Disk meters, and native `client.shell()` PTY
+- Multi-service Dashboard and Health Check Monitor with latency sparklines
+- Automatic update detection with 6h cache and in-TUI `update install`
+- Windows TUI stdin bridge and native Windows port/host probes
+- MCP SSH connection pooling with per-call `[timing]` breakdown
+
 ---
 
 ## Planned
 
 ### Features
 
-- Service health checks and monitoring dashboard
-- Local emulated S3 and Pub/Sub providers (full implementation)
 - WebSocket transport for MCP server
 - MCP sampling support for AI-driven remediation
 - Multi-architecture CI matrix for ARM native builds (beyond linux-arm64)
